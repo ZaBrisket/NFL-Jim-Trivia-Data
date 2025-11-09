@@ -1,0 +1,10 @@
+player_id,player_name,position,year_id,age,team_name_abbr,comp_name_abbr,pos,games,games_started,pass_yds_per_att_idx,pass_net_yds_per_att_idx,pass_adj_yds_per_att_idx,pass_adj_net_yds_per_att_idx,pass_cmp_pct_idx,pass_td_pct_idx,pass_int_pct_idx,pass_sacked_pct_idx,pass_rating_idx,awards
+WillDo01,Doug Williams,QB,1978,23,TAM,NFL,QB,10,10,85,100,96,104,48,95,112,129,82,AP ORoY-3
+WillDo01,Doug Williams,QB,1979,24,TAM,NFL,QB,16,16,85,103,83,94,57,104,84,138,74,
+WillDo01,Doug Williams,QB,1980,25,TAM,NFL,QB,16,16,90,99,101,107,78,95,119,117,96,
+WillDo01,Doug Williams,QB,1981,26,TAM,NFL,QB,16,16,112,122,117,123,83,98,119,121,105,
+WillDo01,Doug Williams,QB,1982,27,TAM,NFL,QB,9,9,93,103,97,102,92,86,110,123,94,
+WillDo01,Doug Williams,QB,,,,,,,,,,,,,,,,,
+WillDo01,Doug Williams,QB,1987,32,WAS,NFL,QB,5,2,123,129,127,131,106,137,106,116,126,
+WillDo01,Doug Williams,QB,1988,33,WAS,NFL,QB,11,10,97,110,102,110,103,98,110,129,103,
+WillDo01,Doug Williams,QB,1989,34,WAS,NFL,QB,4,2,84,101,86,95,98,64,107,133,85,

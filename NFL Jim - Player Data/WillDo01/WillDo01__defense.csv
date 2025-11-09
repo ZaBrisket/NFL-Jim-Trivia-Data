@@ -1,0 +1,9 @@
+player_id,player_name,position,year_id,age,team_name_abbr,comp_name_abbr,pos,games,games_started,def_int,def_int_yds,def_int_td,def_int_long,fumbles_forced,fumbles,fumbles_rec,fumbles_rec_yds,fumbles_rec_td,sacks,tackles_combined,tackles_solo,tackles_assists,safety_md,awards
+WillDo01,Doug Williams,QB,1978,23,TAM,NFL,QB,10,10,0,0,0,0,0,5,2,-6,0,0.0,0,0,0,0,AP ORoY-3
+WillDo01,Doug Williams,QB,1979,24,TAM,NFL,QB,16,16,0,0,0,0,0,2,1,-5,0,0.0,0,0,0,0,
+WillDo01,Doug Williams,QB,1980,25,TAM,NFL,QB,16,16,0,0,0,0,0,7,2,0,0,0.0,0,0,0,0,
+WillDo01,Doug Williams,QB,1981,26,TAM,NFL,QB,16,16,0,0,0,0,0,9,3,-31,0,0.0,0,0,0,0,
+WillDo01,Doug Williams,QB,1982,27,TAM,NFL,QB,9,9,0,0,0,0,0,9,4,0,0,0.0,0,0,0,0,
+WillDo01,Doug Williams,QB,,,,,,,,,,,,,,,,,,,,,,
+WillDo01,Doug Williams,QB,1987,32,WAS,NFL,QB,5,2,0,0,0,0,0,3,0,0,0,0.0,0,0,0,0,
+WillDo01,Doug Williams,QB,1988,33,WAS,NFL,QB,11,10,0,0,0,0,0,6,0,0,0,0.0,0,0,0,0,
